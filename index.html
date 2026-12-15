@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Fidesa – Faithful Backups</title>
-  <meta name="description" content="Simple, reliable, and secure backup solution. Coming soon."/>
+  <title>Fidesa Backup Free</title>
+  <meta name="description" content="Fidesa Backup Free beta is now available. Download version 0.1.0 for Windows x64."/>
   <style>
     :root {
       --teal: #0F766E;
@@ -40,18 +40,55 @@
     }
     .coming {
       font-size: 1.7rem;
-      margin: 2rem 0 4rem;
+      margin: 1rem 0 2rem;
       opacity: 0.95;
     }
     main {
       flex: 1;
-      max-width: 800px;
+      max-width: 960px;
       margin: 0 auto;
       padding: 0 2rem;
       font-size: 1.2rem;
       line-height: 1.7;
     }
-    main p { margin: 2.5rem 0; opacity: 0.9; }
+    main p { margin: 1.5rem 0; opacity: 0.9; }
+    .features {
+      max-width: 760px;
+      margin: 1.5rem auto;
+      padding-left: 1.5rem;
+      text-align: left;
+    }
+    .features li { margin: 0.6rem 0; }
+    .notice { font-size: 1rem; opacity: 0.75; }
+    .product-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 2rem auto;
+      border: 1px solid rgba(226, 232, 240, 0.2);
+      border-radius: 0.75rem;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+    .actions a {
+      display: inline-block;
+      padding: 0.8rem 1.3rem;
+      border: 1px solid var(--emerald);
+      border-radius: 0.5rem;
+      color: var(--light);
+      text-decoration: none;
+    }
+    .actions a:first-child {
+      background: var(--emerald);
+      color: var(--dark);
+      font-weight: 700;
+    }
+    .actions a:hover { filter: brightness(1.1); }
     footer {
       padding: 3rem;
       font-size: 0.9rem;
@@ -67,18 +104,34 @@
 <body>
 
   <div class="logo"></div>
-  <h1>Fidesa</h1>
-  <p class="coming">Available soon</p>
+  <h1>Fidesa Backup Free</h1>
+  <p class="coming">Beta 0.1.0 is now available for Windows x64</p>
 
   <main>
-    <p>Never lose your data again.<br>
-       Fidesa automatically backs up your important folders with military-grade encryption and zero-knowledge privacy.</p>
+    <p>Fidesa Backup is a Windows desktop app for backing up folders to a local or network-mounted directory. Each backup is a snapshot with a searchable catalog, so you can browse, restore, and verify your data.</p>
 
-    <p>Features<br>
-       Real-time monitoring • Version history • One-click restore • Cross-platform (Windows, macOS, Linux) • No subscription</p>
+    <img class="product-image" src="images/main-window.png" alt="Fidesa Backup Free main window">
+
+    <div class="actions">
+      <a href="https://github.com/arx-fidesa/fidesa-backup/releases/download/v0.1.0-beta/FidesaBackupFree-0.1.0-beta-win-x64.zip">Download beta 0.1.0</a>
+      <a href="https://github.com/arx-fidesa/fidesa-backup">View on GitHub</a>
+    </div>
+
+    <h2>Features</h2>
+    <ul class="features">
+      <li>Full and incremental backups, with unchanged files skipped.</li>
+      <li>Snapshot history with searchable file catalogs and SHA-256 checksums.</li>
+      <li>Restore a complete source, a folder, or an individual file.</li>
+      <li>Verify stored backups, with full and quick verification options.</li>
+      <li>Optional repository encryption and zstd compression.</li>
+      <li>Progress indicators and cancellation for backup, restore, and verification.</li>
+      <li>Free desktop app.</li>
+    </ul>
+
+    <p class="notice">Backups are started manually; scheduling and automatic retention are not available. This is pre-release software, so don't rely on it as the only copy of important data.</p>
   </main>
 
-  <footer>© 2025 Fidesa</footer>
+  <footer>© 2026 Fidesa</footer>
 
 </body>
 </html>
